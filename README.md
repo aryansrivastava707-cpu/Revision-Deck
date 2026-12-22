@@ -53,7 +53,7 @@
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/aryansrivastava707-cpu/RevisionDeck.git
+git clone https://github.com/aryansrivastava707-cpu/Revision-Deck.git
 cd RevisionDeck
 ```
 
